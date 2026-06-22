@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frontend Demo</title>
+</head>
+<body>
+
+<h1>Frontend Kubernetes Demo</h1>
+
+<button onclick="consultar()">Consultar Backend</button>
+
+<p id="resultado"></p>
+
+<script>
+async function consultar() {
+
+    const response = await fetch('/api');
+
+    const texto = await response.text();
+
+    document.getElementById("resultado").innerText = texto;
+}
+</script>
+
+</body>
+</html>
